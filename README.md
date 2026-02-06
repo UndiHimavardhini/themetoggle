@@ -15,7 +15,7 @@ using CSS variables and JavaScript.
 - JavaScript
 
 ## Live Demo
-Add your live demo link here
+https://undihimavardhini.github.io/themetoggle/
 
 ---
 Web Development Internship – Task 13
